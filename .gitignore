@@ -1,0 +1,16 @@
+/app
+/node_modules
+/.vite
+/public/build
+/public/hot
+/bootstrap/ssr
+.env
+.dbpass
+.demo-password
+.hmac-secret
+.payment-secret
+/storage/framework/air
+/storage/framework/air-queue
+/grow-app
+*.log
+.tunnel.pid
